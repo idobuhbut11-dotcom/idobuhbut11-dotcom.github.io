@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7FugK9+Y9+5r5QIbgxaB6hIGYf4rODfYksui4GTllVE='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-B/G5pPhVoCxjAgP/ACXnE8IFyuJc2CO7WiFIc4KPJaM='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://buhbut.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
@@ -86,8 +86,7 @@ h1.vf{font-size:clamp(2.75rem,7.4vw,5.5rem);line-height:1.04;letter-spacing:-.01
 .rc{flex:0 0 clamp(220px,24vw,280px);scroll-snap-align:start;margin:0}
 .im{position:relative;display:block;border-radius:22px;overflow:hidden;background:#000}
 .rc .im{aspect-ratio:4/5}
-.rc figcaption{margin-top:14px;font-weight:600;line-height:1.35}
-.rc small,.wk small{display:block;color:var(--mute);font-weight:400;font-size:.875rem;margin-top:4px}
+.wk small{display:block;color:var(--mute);font-weight:400;font-size:.875rem;margin-top:4px}
 
 .grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:20px;margin-top:44px}
 .grid>.wk{flex:0 0 calc((100% - 100px)/6)}
@@ -381,7 +380,7 @@ const who=f=>SAME[f]||f;
 const HERO=VIRAL.filter((r,i)=>VIRAL.findIndex(x=>who(x[0])===who(r[0]))===i).slice(0,3);
 $('#fan').innerHTML=HERO.map(([f,v,t],i)=>`<figure class="f${i+1}"><img src="img/${f}.jpg" alt="${esc(t)}">${views(v)}</figure>`).join('');
 
-$('#rail').innerHTML=VIRAL.map(([f,v,t,s])=>`<figure class="rc"><div class="im"><img src="img/${f}.jpg" alt="" loading="lazy">${views(v)}</div><figcaption>${esc(t)}<small>${esc(s)}</small></figcaption></figure>`).join('');
+$('#rail').innerHTML=VIRAL.map(([f,v,t])=>`<figure class="rc"><div class="im"><img src="img/${f}.jpg" alt="${esc(t)}" loading="lazy">${views(v)}</div></figure>`).join('');
 
 $('#grid').innerHTML=WORKS.map(([f,t],i)=>`<button type="button" class="wk" data-i="${i}"><span class="im"><img src="img/${f}.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="t">${esc(t)}</span><small>לצפייה בסרטון</small></button>`).join('');
 
