@@ -3,8 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cqIumlx79Kf2/5L7Vbtuz+P0fe7k8kAyGmwIcKqH6gk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<link rel="canonical" href="https://idobuhbut11-dotcom.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://idobuhbut11-dotcom.github.io/">
+<meta property="og:title" content="תיק עבודות עריכת וידאו">
+<meta property="og:description" content="תיק עבודות עריכת וידאו: רילס, סרטונים קצרים וקטעים מפודקאסטים ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי.">
+<meta property="og:image" content="https://idobuhbut11-dotcom.github.io/img/out.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="תיק עבודות עריכת וידאו: רילס, סרטונים קצרים וקטעים מפודקאסטים ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>תיק עבודות עריכת וידאו</title>
-<meta name="claude:search" content="אתר תיק עבודות של עורך וידאו לרשתות, בעברית, בעיצוב לבן עם כחול כהה ונגיעות של כחול בהיר לפי חלוקת צבעים 60-30-10, עם מסגרות של עינית מצלמה. מציג סרטונים קצרים שנערכו עם מספרי הצפיות שלהם, עבודות נוספות מפודקאסטים ומתוכן על כסף שמתנגנות בנגן בתוך הדף, לקוחות עם תמונות פרופיל מסודרים לפי מספר העוקבים, מותגים עם מספר הלקוחות שלהם, שירותים וכפתור וואטסאפ. דומה לאתר פורטפוליו או שואוריל של עורך סרטונים.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Karantina:wght@700&display=swap" rel="stylesheet">
@@ -121,6 +131,16 @@ h1.vf{font-size:clamp(40px,5.6vw,76px);white-space:nowrap;margin-inline-start:-.
 @media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:28px max(5vw,16px) 96px;background:var(--sec);color:var(--onm);font-size:14px}
+footer a,footer .lnk{color:inherit}
+.lnk{background:none;border:0;padding:0;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lnk:hover{color:#fff}
+dialog.pv{width:min(560px,calc(100vw - 32px));max-height:86dvh;padding:28px 24px 24px;border:0;border-radius:20px;background:var(--bg);color:var(--ink);overflow:auto}
+.pv::backdrop{background:rgb(0 0 0/.6)}
+.pv h2{margin:0 0 14px;font-size:26px;font-weight:800}
+.pv ul{margin:0;padding-inline-start:20px;display:grid;gap:10px;line-height:1.6;font-size:16px}
+.pv bdi{white-space:nowrap}
+.pv .upd{margin:16px 0 0;color:var(--mute);font-size:14px}
+.pv .btn{margin-top:18px;cursor:pointer;font-family:inherit}
 .fab{position:fixed;bottom:max(18px,env(safe-area-inset-bottom,0px));left:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 10px 30px rgb(0 0 0/.3)}
 .fab svg{width:30px;height:30px;fill:currentColor}
 dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff;overflow:hidden}
@@ -237,6 +257,7 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 
 <footer>
 <span>עריכת וידאו · סרטונים קצרים ופודקאסטים</span>
+<button type="button" class="lnk" id="pvo">פרטיות ועוגיות</button>
 <a href="#top">חזרה למעלה</a>
 </footer>
 <a class="fab js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg aria-hidden="true"><use href="#wa"/></svg></a>
@@ -245,6 +266,20 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <button type="button" class="x" id="plx" aria-label="סגירה"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <button type="button" class="pv" id="plp" aria-label="הסרטון הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
 <button type="button" class="nx" id="pln" aria-label="הסרטון הבא"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+</dialog>
+<dialog class="pv" id="pv" aria-labelledby="pvh">
+<h2 id="pvh">פרטיות ועוגיות</h2>
+<ul>
+<li><b>אין עוגיות.</b> האתר לא משתמש בעוגיות (cookies) ולא שומר שום מידע בדפדפן שלכם.</li>
+<li><b>אין מעקב.</b> אין באתר כלים של סטטיסטיקה, פרסום או מעקב אחרי מבקרים.</li>
+<li><b>לא נאסף מידע אישי.</b> אין באתר טפסים, הרשמה או תשלום.</li>
+<li><b>גופנים.</b> הגופנים של האתר נטענים מ-Google Fonts, ולכן הדפדפן פונה לשרתים של גוגל כדי להוריד אותם.</li>
+<li><b>אחסון.</b> כמו בכל אתר, שרת האחסון עשוי לרשום כתובות IP של מבקרים לצורכי אבטחה.</li>
+<li><b>וואטסאפ וקישורים.</b> הכפתור „דברו איתי” פותח את וואטסאפ עם הודעה מוכנה, וההודעה נשלחת רק אחרי לחיצה על שליחה. הקישורים לאינסטגרם, ליוטיוב ולאתרי המותגים מובילים לאתרים אחרים, ולכל אחד מהם מדיניות פרטיות משלו.</li>
+<li><b>שאלות?</b> אפשר לכתוב בוואטסאפ: <bdi dir="ltr">054-923-3622</bdi></li>
+</ul>
+<p class="upd">עודכן בדצמבר 2026</p>
+<button type="button" class="btn acc" id="pvx">הבנתי</button>
 </dialog>
 
 <script>
@@ -341,6 +376,11 @@ const step=()=>(rail.querySelector('.rc')?.offsetWidth||240)+18;
 const go=d=>rail.scrollBy({left:d*step(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 $('#next').addEventListener('click',()=>go(-1));
 $('#prev').addEventListener('click',()=>go(1));
+
+const pv=$('#pv');
+$('#pvo').addEventListener('click',()=>{pv.showModal();pv.scrollTop=0});
+$('#pvx').addEventListener('click',()=>pv.close());
+pv.addEventListener('click',e=>{if(e.target===pv)pv.close()});
 }
 </script>
 </body>
