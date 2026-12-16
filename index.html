@@ -9,10 +9,10 @@
 <meta property="og:locale" content="he_IL">
 <meta property="og:url" content="https://buhbut.pages.dev/">
 <meta property="og:title" content="תיק עבודות עריכת וידאו">
-<meta property="og:description" content="תיק עבודות עריכת וידאו: רילס, סרטונים קצרים וקטעים מפודקאסטים ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי.">
+<meta property="og:description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
 <meta property="og:image" content="https://buhbut.pages.dev/img/out.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="תיק עבודות עריכת וידאו: רילס, סרטונים קצרים וקטעים מפודקאסטים ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי.">
+<meta name="description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <title>תיק עבודות עריכת וידאו</title>
@@ -29,7 +29,16 @@ h1,h2,h3{margin:0;font-weight:700}
 .skip:focus{top:12px}
 .band{padding-block:clamp(72px,10vw,128px);padding-inline:max(5vw,20px,env(safe-area-inset-left,0px))}
 .wrap{max-width:1120px;margin-inline:auto}
-#viral,#clients{background:var(--pan)}
+#viral,#clients,#how{background:var(--pan)}
+.trust{color:var(--mute);font-size:.9375rem;line-height:1.5;max-width:34em;margin:22px auto 0}
+.cta{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:56px;text-align:center}
+.lead,.trust,.contact p,.cta p{text-wrap:balance}
+.cta p{margin:0;font-size:clamp(1.375rem,2.6vw,1.75rem);font-weight:700}
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:st}
+.steps li{counter-increment:st;background:#fff;border-radius:var(--r);padding:30px 28px;box-shadow:0 4px 24px rgb(0 0 0/.06);color:var(--mute)}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;font-size:1.25rem;margin-bottom:18px}
+.steps b{display:block;color:var(--ink);font-size:1.375rem;line-height:1.25;margin-bottom:8px}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr);gap:14px}}
 h2.vf{font-size:clamp(2.125rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.01em}
 .sub{color:var(--mute);font-size:clamp(1.0625rem,1.7vw,1.3125rem);line-height:1.4;max-width:34em;margin:14px 0 0}
 .note{color:var(--mute);font-size:.875rem;margin:20px 0 0}
@@ -46,7 +55,7 @@ nav a.go:hover{background:var(--acch)}
 .hero{text-align:center;padding-bottom:clamp(48px,7vw,96px)}
 .hero .wrap{display:flex;flex-direction:column;align-items:center}
 .kick{color:var(--mute);margin:0 0 14px;font-size:clamp(1rem,1.6vw,1.25rem);font-weight:600}
-h1.vf{font-size:clamp(3rem,8.4vw,6rem);line-height:1.02;letter-spacing:-.015em;white-space:nowrap}
+h1.vf{font-size:clamp(2.75rem,7.4vw,5.5rem);line-height:1.04;letter-spacing:-.015em;max-width:12em;text-wrap:balance}
 .stat{display:flex;flex-direction:column;align-items:center;gap:4px;margin:30px 0 0}
 .stat b{font-size:clamp(4.25rem,12vw,8rem);line-height:1;font-weight:700;letter-spacing:-.035em;direction:ltr;color:var(--acct);background:linear-gradient(90deg,#0052cc,#0a7cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .stat span{font-size:clamp(1.0625rem,1.6vw,1.25rem);font-weight:600}
@@ -185,14 +194,15 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <section class="band hero">
 <div class="wrap">
 <div>
-<p class="kick">רילס, סרטונים קצרים וקטעים מפודקאסטים ליוצרים, עסקים ומותגים</p>
-<h1 class="vf">עריכת וידאו</h1>
+<p class="kick">עורך וידאו לרילס, סרטונים קצרים ופודקאסטים</p>
+<h1 class="vf">סרטונים שעוצרים את הגלילה</h1>
 <div class="stat"><b>11.7M</b><span>צפיות ב-11 סרטונים שערכתי</span></div>
-<p class="lead">אני הופך חומר גולמי לסרטונים קצרים שעוצרים את הגלילה: הוק חזק בשנייה הראשונה, כתוביות, קצב ומוזיקה. עבדתי עם מישל ניסימוב, מאסטר אוהד, תהל אזולאי, איתי עוזרי ועוד.</p>
+<p class="lead">אתם מצלמים, אני דואג לכל השאר: הוק שתופס בשנייה הראשונה, קצב שמחזיק עד הסוף, כתוביות, מוזיקה וסאונד נקי. ככה יוצא סרטון מקצועי שבנוי כדי שיראו אותו עד הסוף.</p>
 <div class="btns">
 <a class="btn acc js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>דברו איתי בוואטסאפ</a>
-<a class="btn" href="#viral">לסרטונים</a>
+<a class="btn" href="#viral">לסרטונים שערכתי</a>
 </div>
+<p class="trust">שלחו הודעה קצרה בלי התחייבות. כבר עבדתי עם מישל ניסימוב, מאסטר אוהד, תהל אזולאי, איתי עוזרי ומותגים כמו סמיילי ודראון בודי.</p>
 </div>
 <div class="fan" id="fan"></div>
 </div>
@@ -202,8 +212,8 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <div class="wrap">
 <div class="head">
 <div>
-<h2 class="vf">סרטונים שהתפוצצו</h2>
-<p class="sub">סרטונים קצרים שערכתי ליוצרים ועסקים, לפי מספר הצפיות.</p>
+<h2 class="vf">מיליוני צפיות, סרטון אחרי סרטון</h2>
+<p class="sub">כמה מהסרטונים שערכתי ליוצרים ולעסקים, מהנצפה ביותר.</p>
 </div>
 <div class="arrows">
 <button type="button" id="prev" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -212,21 +222,22 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 </div>
 <div class="rail" id="rail" tabindex="0" aria-label="סרטונים שהתפוצצו"></div>
 <p class="note">מספרי הצפיות לקוחים מהפרופילים ברשתות.</p>
+<div class="cta"><p>רוצים סרטון כזה גם לכם?</p><a class="btn acc js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>דברו איתי בוואטסאפ</a></div>
 </div>
 </section>
 
 <section class="band more" id="more">
 <div class="wrap">
 <h2 class="vf">עוד עבודות</h2>
-<p class="sub">קטעים מפודקאסטים ותוכן על כסף ומסחר. לחיצה על סרטון מנגנת אותו כאן.</p>
+<p class="sub">קטעים מפודקאסטים ותוכן על כסף ומסחר. לחצו על סרטון כדי לצפות בו כאן באתר.</p>
 <div class="grid" id="grid"></div>
 </div>
 </section>
 
 <section class="band" id="clients">
 <div class="wrap">
-<h2 class="vf">לקוחות שעבדתי איתם</h2>
-<p class="sub">יוצרים, מאמנים, עסקים ומותגים, לפי מספר העוקבים. לחיצה על לקוח פותחת את העמוד שלו.</p>
+<h2 class="vf">יוצרים ומותגים שעבדו איתי</h2>
+<p class="sub">יוצרי תוכן, מאמנים, עסקים ומותגים. לחצו על לקוח כדי לראות את העמוד שלו.</p>
 <div class="stars" id="stars"></div>
 <div class="chips" id="chips"></div>
 <h3 class="grp">מותגים</h3>
@@ -236,26 +247,39 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 
 <section class="band" id="services">
 <div class="wrap">
-<h2 class="vf">מה אני עושה</h2>
-<p class="sub">כל מה שבין החומר שצילמתם לסרטון שמוכן לעלות לאוויר.</p>
+<h2 class="vf">מה אתם מקבלים</h2>
+<p class="sub">שולחים לי את מה שצילמתם, ומקבלים סרטון שמוכן לעלות לאוויר.</p>
 <div class="svc">
-<div class="row"><b>V1</b><div><h3>סרטונים קצרים לרשתות</h3><p>חיתוכים בקצב, מבנה שמחזיק עד הסוף, גרסאות לכל רשת.</p></div></div>
-<div class="row"><b>V2</b><div><h3>הוקים וכתוביות</h3><p>פתיח שעוצר את הגלילה, כתוביות מעוצבות וטקסט על המסך.</p></div></div>
-<div class="row"><b>V3</b><div><h3>קטעים מפודקאסטים</h3><p>מפרק ארוך לקליפים קצרים, עם הרגעים הכי חזקים בשיחה.</p></div></div>
-<div class="row"><b>A1</b><div><h3>סאונד ומוזיקה</h3><p>ניקוי סאונד, מוזיקה ואפקטים שמחזקים את הרגע.</p></div></div>
+<div class="row"><b>V1</b><div><h3>סרטונים קצרים לרשתות</h3><p>עריכה בקצב שמחזיק את הצופה עד השנייה האחרונה, בגודל ובפורמט שמתאימים לכל רשת.</p></div></div>
+<div class="row"><b>V2</b><div><h3>הוקים וכתוביות</h3><p>פתיח שעוצר את הגלילה כבר בשנייה הראשונה, וכתוביות מעוצבות שמאפשרות לצפות גם בלי סאונד.</p></div></div>
+<div class="row"><b>V3</b><div><h3>קטעים מפודקאסטים</h3><p>מפרק אחד ארוך יוצאים הרבה קליפים קצרים, עם הרגעים הכי חזקים בשיחה.</p></div></div>
+<div class="row"><b>A1</b><div><h3>סאונד ומוזיקה</h3><p>סאונד נקי, מוזיקה ואפקטים שנותנים לכל רגע את האנרגיה הנכונה.</p></div></div>
 </div>
+</div>
+</section>
+
+<section class="band" id="how">
+<div class="wrap">
+<h2 class="vf">איך מתחילים?</h2>
+<p class="sub">שלושה צעדים פשוטים, והסרטון שלכם בדרך.</p>
+<ol class="steps">
+<li><b>שולחים הודעה</b>לוחצים על הכפתור ומספרים לי בכמה מילים על הסרטון ועל המטרה שלו.</li>
+<li><b>מעבירים את החומר</b>שולחים לי את מה שצילמתם, ומסכמים יחד על הסגנון.</li>
+<li><b>מקבלים סרטון מוכן</b>סרטון ערוך עם כתוביות, מוזיקה וסאונד, שמוכן לעלות לרשת.</li>
+</ol>
+<div class="cta"><a class="btn acc js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>דברו איתי בוואטסאפ</a></div>
 </div>
 </section>
 
 <section class="band contact" id="contact">
 <div class="wrap">
 <div>
-<h2 class="vf">יש לכם חומר שמחכה לעריכה?</h2>
-<p>שלחו הודעה בוואטסאפ, ספרו בכמה מילים על הסרטון ונתחיל.</p>
+<h2 class="vf">הסרטון הבא שלכם מתחיל בהודעה אחת</h2>
+<p>ספרו לי מה צילמתם ומה אתם רוצים להשיג, ואחזור אליכם עם רעיון לעריכה.</p>
 </div>
 <div class="call">
 <a class="num js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener">054-923-3622</a>
-<a class="btn lite js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>שליחת הודעה בוואטסאפ</a>
+<a class="btn lite js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>דברו איתי בוואטסאפ</a>
 </div>
 </div>
 </section>
