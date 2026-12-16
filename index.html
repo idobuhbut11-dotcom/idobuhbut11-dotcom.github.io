@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-oRExLJ3j04sIQz50oZyZuotGBk7hBr6grTPVoPcoCQM='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7FugK9+Y9+5r5QIbgxaB6hIGYf4rODfYksui4GTllVE='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://buhbut.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:url" content="https://buhbut.pages.dev/">
 <meta property="og:title" content="תיק עבודות עריכת וידאו">
-<meta property="og:description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
+<meta property="og:description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-13 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
 <meta property="og:image" content="https://buhbut.pages.dev/img/out.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-11 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
+<meta name="description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-13 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <title>תיק עבודות עריכת וידאו</title>
@@ -198,7 +198,7 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <div>
 <p class="kick">עורך וידאו לרילס, סרטונים קצרים ופודקאסטים</p>
 <h1 class="vf">סרטונים שעוצרים את הגלילה</h1>
-<div class="stat"><b>11.7M</b><span>צפיות ב-11 סרטונים שערכתי</span></div>
+<div class="stat"><b>13.2M</b><span>צפיות ב-13 סרטונים שערכתי</span></div>
 <p class="lead">אתם מצלמים, אני דואג לכל השאר: הוק שתופס בשנייה הראשונה, קצב שמחזיק עד הסוף, כתוביות, מוזיקה וסאונד נקי. ככה יוצא סרטון מקצועי שבנוי כדי שיראו אותו עד הסוף.</p>
 <div class="btns">
 <a class="btn acc js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>דברו איתי בוואטסאפ</a>
@@ -328,7 +328,9 @@ const VIRAL=[
 ['ugly',386.4,'מכוער חתיך','קטע מפודקאסט'],
 ['thai2',358.3,'למה אני גרה בתאילנד חלק 2','ולוג'],
 ['tzachi',276.7,'„תגיד צחי”','שף ובשרים'],
-['thai',170.7,'למה תאילנד לא רואה את ישראל','ולוג']];
+['thai',170.7,'למה תאילנד לא רואה את ישראל','ולוג'],
+['car',740.7,'מכונית־על ברחוב','רכבי יוקרה'],
+['bagrut',677.5,'קורע את תעודת הבגרות','קטע מפודקאסט']];
 
 /* עוד עבודות: שם הקובץ (תמונה ב-img, סרטון ב-vid), כותרת */
 const WORKS=[
@@ -367,6 +369,10 @@ const ig=h=>`https://www.instagram.com/${h}/`;
 for(const a of document.querySelectorAll('.js-wa'))a.href=`https://wa.me/${WA}?text=${encodeURIComponent(MSG)}`;
 
 VIRAL.sort((a,b)=>b[1]-a[1]);
+
+/* סך הצפיות בראש האתר מחושב לבד מהרשימה */
+$('.stat b').textContent=kv(VIRAL.reduce((a,r)=>a+r[1],0));
+$('.stat span').textContent=`צפיות ב-${VIRAL.length} סרטונים שערכתי`;
 CLIENTS.sort((a,b)=>b[3]-a[3]);
 
 /* סרטונים של אותו בן אדם: בראש האתר מוצג רק הנצפה ביותר מכל אחד */
