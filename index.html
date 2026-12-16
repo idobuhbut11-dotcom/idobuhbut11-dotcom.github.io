@@ -134,16 +134,20 @@ h1.vf{font-size:clamp(2.75rem,7.4vw,5.5rem);line-height:1.04;letter-spacing:-.01
 .contact .wrap{display:flex;flex-direction:column;align-items:center}
 .contact p{font-size:clamp(1.0625rem,1.7vw,1.3125rem);max-width:30em;margin:16px auto 0}
 .call{display:flex;flex-direction:column;align-items:center;gap:24px;margin-top:34px}
-.num{font-size:clamp(3rem,8.5vw,5.75rem);font-weight:700;line-height:1;letter-spacing:-.02em;text-decoration:none;direction:ltr;color:#fff}
+.num{font-size:clamp(2.25rem,10.5vw,5.75rem);white-space:nowrap;font-weight:700;line-height:1;letter-spacing:-.02em;text-decoration:none;direction:ltr;color:#fff}
 .num:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
 .contact :focus-visible{outline-color:#fff}
 .btn.lite{background:#fff;border-color:#fff;color:#0058b9}
 .btn.lite:hover{background:var(--pan);border-color:var(--pan);color:#0058b9}
 
-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 24px;padding:16px max(5vw,20px) 100px;background:var(--pan);color:var(--mute);font-size:.875rem;border-top:1px solid var(--line)}
-footer a,.lnk{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
-.lnk{background:none;border:0;padding:0;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-footer a:hover,.lnk:hover{color:var(--acct)}
+footer{background:var(--pan);border-top:1px solid var(--line);color:var(--mute);font-size:.8125rem;line-height:1.5;padding-block:18px 22px;padding-inline:max(5vw,20px) max(5vw,96px)}
+.fwrap{max-width:1120px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 24px}
+.fwrap p{margin:0}
+.flinks{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.flinks a,.lnk{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--ink);text-decoration:none;background:none;border:0;font:inherit;cursor:pointer}
+.flinks>*+*::before{content:"";position:absolute;inset-inline-start:0;top:50%;width:1px;height:12px;margin-top:-6px;background:var(--line)}
+.flinks a:hover,.lnk:hover{color:var(--acct);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){footer{padding:22px 20px 96px}.fwrap{flex-direction:column;text-align:center;gap:2px}}
 dialog.pv{width:min(560px,calc(100vw - 32px));max-height:86dvh;padding:32px 28px 28px;border:0;border-radius:var(--r);background:var(--bg);color:var(--ink);overflow:auto;box-shadow:0 30px 80px rgb(0 0 0/.25)}
 .pv::backdrop{background:rgb(0 0 0/.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .pv h2{margin:0 0 16px;font-size:1.75rem}
@@ -287,9 +291,15 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 </main>
 
 <footer>
-<span>עריכת וידאו · סרטונים קצרים ופודקאסטים</span>
+<div class="fwrap">
+<p>עריכת וידאו · סרטונים קצרים ופודקאסטים</p>
+<nav class="flinks" aria-label="קישורים בתחתית העמוד">
+<a class="js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener">וואטסאפ</a>
 <button type="button" class="lnk" id="pvo">פרטיות ועוגיות</button>
 <a href="#top">חזרה למעלה</a>
+</nav>
+<p>© 2026 כל הזכויות שמורות</p>
+</div>
 </footer>
 <a class="fab js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 <dialog class="pl" id="pl" aria-label="נגן וידאו">
