@@ -23,6 +23,8 @@
 <meta name="description" content="עורך וידאו לרילס, סרטונים קצרים וקטעים מפודקאסטים, ליוצרים ולעסקים. יותר מ-13 מיליון צפיות בסרטונים שערכתי. דברו איתי בוואטסאפ.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <title>עידו בוחבוט | עריכת וידאו מקצועית</title>
 <style>
 :root{color-scheme:light;--bg:#fff;--pan:#f5f5f7;--line:#d2d2d7;--ink:#1d1d1f;--mute:#6e6e73;--acc:#0071e3;--acch:#0062c4;--acct:#0066cc;--r:28px;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Hebrew",Arial,sans-serif}
@@ -53,7 +55,9 @@ h2.vf{font-size:clamp(2.125rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.01e
 
 header.top{position:sticky;top:0;z-index:20;background:rgb(255 255 255/.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgb(0 0 0/.08);padding-inline:max(5vw,12px)}
 .top .wrap{display:flex;align-items:center;min-height:56px}
-nav{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;width:100%}
+.brand{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-inline-end:10px;border-radius:10px}
+.brand img{display:block;height:28px;width:auto}
+nav{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
 nav::-webkit-scrollbar{display:none}
 nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--ink);opacity:.82;font-size:.9375rem}
 nav a:hover{opacity:1}
@@ -193,6 +197,7 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 
 <header class="top">
 <div class="wrap">
+<a class="brand" href="#top" aria-label="לראש העמוד"><img src="img/logo.png" alt="" width="36" height="28"></a>
 <nav aria-label="ניווט ראשי">
 <a class="go js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener">דברו איתי</a>
 <a href="#viral">סרטונים</a>
