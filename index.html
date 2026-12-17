@@ -61,8 +61,7 @@ nav{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none
 nav::-webkit-scrollbar{display:none}
 nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--ink);opacity:.82;font-size:.9375rem}
 nav a:hover{opacity:1}
-nav a.go{opacity:1;background:var(--acc);color:#fff;font-weight:600;border-radius:999px;padding:0 18px;margin-inline-end:8px}
-nav a.go:hover{background:var(--acch)}
+@media(max-width:430px){nav{gap:0}nav a{padding:0 7px;font-size:.875rem}.brand{margin-inline-end:2px}}
 
 .hero{text-align:center;padding-bottom:clamp(48px,7vw,96px)}
 .hero .wrap{display:flex;flex-direction:column;align-items:center}
@@ -199,7 +198,6 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <div class="wrap">
 <a class="brand" href="#top" aria-label="לראש העמוד"><img src="img/logo.png" alt="" width="36" height="28"></a>
 <nav aria-label="ניווט ראשי">
-<a class="go js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener">דברו איתי</a>
 <a href="#viral">סרטונים</a>
 <a href="#more">עבודות</a>
 <a href="#clients">לקוחות</a>
