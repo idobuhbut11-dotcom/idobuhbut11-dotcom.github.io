@@ -67,10 +67,8 @@ nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0
 nav a:hover{opacity:1}
 @media(max-width:430px){nav{gap:0}nav a{padding:0 7px;font-size:.875rem}.brand{margin-inline-end:2px}}
 
-.hero{position:relative;text-align:center;padding-top:clamp(36px,5vw,80px);padding-bottom:clamp(56px,7vw,104px);background:radial-gradient(80% 60% at 50% 0%,#eaf0ff,rgb(234 240 255/0) 72%),var(--bg)}
+.hero{position:relative;text-align:center;padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(56px,7vw,104px);background:radial-gradient(80% 60% at 50% 0%,#eaf0ff,rgb(234 240 255/0) 72%),var(--bg)}
 .hero .wrap{display:flex;flex-direction:column;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding-block:5px;padding-inline:5px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px -8px rgb(30 91 228/.35);color:var(--ink);font-size:clamp(.875rem,1.4vw,1rem);font-weight:600;line-height:1.3}
-.pill img{flex:none;box-sizing:content-box;height:18px;width:auto;padding:6px 9px;border-radius:999px;background:#eef3ff}
 h1.vf{font-size:clamp(2.75rem,7.4vw,5.5rem);line-height:1.04;letter-spacing:-.015em;max-width:12em;text-wrap:balance}
 h1 em{font-style:normal;color:var(--acct);background:linear-gradient(90deg,#1747c4,#2f6df2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .stats{list-style:none;padding:0;margin:clamp(32px,5vw,52px) 0 0;display:flex;justify-content:center}
@@ -97,7 +95,7 @@ h1 em{font-style:normal;color:var(--acct);background:linear-gradient(90deg,#1747
 @media(max-width:600px){.fan{aspect-ratio:1/.9}.fan figure{width:46%}.fan .f1{left:27%}.fan .f2{left:0}.fan .f3{right:0}}
 @media(max-width:600px){.hero .btns{flex-direction:column;align-items:stretch;width:100%;max-width:380px;margin-inline:auto}.trust{gap:10px;font-size:.875rem}}
 @media(min-width:860px){.hero{text-align:start}.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-areas:"copy fan" "stats fan";column-gap:clamp(32px,5vw,72px);align-items:center;min-height:min(700px,calc(100svh - 170px))}.copy{grid-area:copy;align-self:end}.hero .fan{grid-area:fan;margin:0;aspect-ratio:1/.86}.hero .fan figure{width:48%}.hero .fan .f1{left:26%}.hero .fan .f2{left:0}.hero .fan .f3{right:0}.stats{grid-area:stats;align-self:start;justify-content:flex-start}.stats li{align-items:flex-start;text-align:start}.stats li:first-child{padding-inline-start:0}.hero .btns,.trust{justify-content:flex-start}.hero .lead{margin-inline:0}h1.vf{font-size:clamp(3rem,5.4vw,5rem)}}
-@media(prefers-reduced-motion:no-preference){.copy>*,.stats{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.copy>:nth-child(2){animation-delay:.08s}.copy>:nth-child(3){animation-delay:.16s}.copy>:nth-child(4){animation-delay:.24s}.copy>:nth-child(5){animation-delay:.32s}.stats{animation-delay:.4s}.fan figure{animation:deal 1s cubic-bezier(.2,.7,.2,1) both}.fan .f2{animation-delay:.12s}.fan .f3{animation-delay:.22s}}
+@media(prefers-reduced-motion:no-preference){.copy>*,.stats{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.copy>:nth-child(2){animation-delay:.1s}.copy>:nth-child(3){animation-delay:.2s}.copy>:nth-child(4){animation-delay:.3s}.stats{animation-delay:.4s}.fan figure{animation:deal 1s cubic-bezier(.2,.7,.2,1) both}.fan .f2{animation-delay:.12s}.fan .f3{animation-delay:.22s}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}}
 @keyframes deal{from{opacity:0;transform:translateY(48px) scale(.96)}}
 
@@ -226,7 +224,6 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <section class="band hero">
 <div class="wrap">
 <div class="copy">
-<p class="pill"><img src="img/logo.png" alt="" width="23" height="18"><span>עורך וידאו לרילס ופודקאסטים</span></p>
 <h1 class="vf">סרטונים <em>שעוצרים את הגלילה</em></h1>
 <p class="lead">אתם מצלמים, אני דואג לכל השאר: הוק שתופס מהשנייה הראשונה, קצב שמחזיק עד הסוף, כתוביות, מוזיקה וסאונד נקי.</p>
 <div class="btns">
