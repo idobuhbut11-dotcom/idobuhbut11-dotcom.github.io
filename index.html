@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-x2xJt6UGbpu8o0dM1gB7FAYi0gue7RU4fEaPd1/cFvs='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; frame-src https://www.instagram.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7lh/LuisRCe5HiIZgjF4ajDwhb+tnG3dg3KvV+0kVpc='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://buhbut.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
@@ -226,16 +226,13 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 .pl::backdrop{background:rgb(0 0 0/.92)}
 .pl figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
 .pl video{display:block;height:min(80dvh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;background:#000;border-radius:22px;object-fit:contain}
-#pli{--w:min(400px,calc(100vw - 32px));width:var(--w);height:min(80dvh,calc(var(--w)*1.25 + 208px));background:#fff;border-radius:22px;overflow:hidden}
-#pli iframe{display:block;width:100%;height:100%;border:0}
-.pl [hidden]{display:none!important}
 .pl figcaption{font-weight:600;font-size:1.125rem;text-align:center}
 .pl button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgb(255 255 255/.18);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s}
 .pl button:hover{background:rgb(255 255 255/.32)}
 .pl button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4}
 .pl :focus-visible{outline-color:#fff}
 .pl .x{top:16px;left:16px}.pl .pv{right:max(16px,calc(50% - 46dvh));top:50%;translate:0 -50%}.pl .nx{left:max(16px,calc(50% - 46dvh));top:50%;translate:0 -50%}
-@media(max-width:700px){.pl video{height:min(74dvh,calc((100vw - 32px)*16/9))}#pli{height:min(76dvh,calc(var(--w)*1.25 + 208px))}.pl .pv,.pl .nx{top:auto;bottom:16px;translate:none}.pl .pv{right:calc(50% - 64px)}.pl .nx{left:calc(50% - 64px)}}
+@media(max-width:700px){.pl video{height:min(74dvh,calc((100vw - 32px)*16/9))}.pl .pv,.pl .nx{top:auto;bottom:16px;translate:none}.pl .pv{right:calc(50% - 64px)}.pl .nx{left:calc(50% - 64px)}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.wk:hover img,.star:hover,.fab:hover{transform:none}}
 @media(prefers-reduced-transparency:reduce){header.top{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}.play{background:#fff}}
@@ -372,7 +369,7 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 </footer>
 <a class="fab js-wa" href="https://wa.me/972549233622" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 <dialog class="pl" id="pl" aria-label="נגן וידאו">
-<figure><video id="plv" controls playsinline preload="metadata"></video><div id="pli" hidden></div><a class="btn acc" id="pla" target="_blank" rel="noopener" hidden>לצפייה באינסטגרם</a><figcaption id="plc"></figcaption></figure>
+<figure><video id="plv" controls playsinline preload="metadata"></video><figcaption id="plc"></figcaption></figure>
 <button type="button" class="x" id="plx" aria-label="סגירה"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <button type="button" class="pv" id="plp" aria-label="הסרטון הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
 <button type="button" class="nx" id="pln" aria-label="הסרטון הבא"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
@@ -380,12 +377,11 @@ dialog.pl{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padd
 <dialog class="pv" id="pv" aria-labelledby="pvh">
 <h2 id="pvh">פרטיות ועוגיות</h2>
 <ul>
-<li><b>אין עוגיות שלנו.</b> האתר עצמו לא משתמש בעוגיות (cookies) ולא שומר שום מידע בדפדפן שלכם.</li>
+<li><b>אין עוגיות.</b> האתר לא משתמש בעוגיות (cookies) ולא שומר שום מידע בדפדפן שלכם.</li>
 <li><b>אין מעקב.</b> אין באתר כלים של סטטיסטיקה, פרסום או מעקב אחרי מבקרים.</li>
 <li><b>לא נאסף מידע אישי.</b> אין באתר טפסים, הרשמה או תשלום.</li>
 <li><b>גופנים.</b> האתר משתמש בגופנים שכבר מותקנים במכשיר שלכם, ולא פונה לשרתים חיצוניים כדי להוריד אותם.</li>
 <li><b>אחסון.</b> כמו בכל אתר, שרת האחסון עשוי לרשום כתובות IP של מבקרים לצורכי אבטחה.</li>
-<li><b>סרטון מאינסטגרם.</b> אחד הסרטונים ב„עוד עבודות” מוצג דרך הנגן של אינסטגרם. הנגן נטען רק אחרי שלוחצים על הסרטון, ואז אינסטגרם עשויה להשתמש בעוגיות לפי מדיניות הפרטיות שלה.</li>
 <li><b>וואטסאפ וקישורים.</b> הכפתור „דברו איתנו” פותח את וואטסאפ עם הודעה מוכנה, וההודעה נשלחת רק אחרי לחיצה על שליחה. הקישורים לאינסטגרם, ליוטיוב ולאתרי המותגים מובילים לאתרים אחרים, ולכל אחד מהם מדיניות פרטיות משלו.</li>
 <li><b>שאלות?</b> אפשר לכתוב בוואטסאפ: <bdi dir="ltr">054-923-3622</bdi></li>
 </ul>
@@ -411,9 +407,9 @@ const VIRAL=[
 ['car',740.7,'מכונית־על ברחוב','רכבי יוקרה'],
 ['bagrut',677.5,'קורע את תעודת הבגרות','קטע מפודקאסט']];
 
-/* עוד עבודות: שם הקובץ (תמונה ב-img, סרטון ב-vid), כותרת, ואם הסרטון נמצא רק באינסטגרם: הקוד שלו מהקישור */
+/* עוד עבודות: שם הקובץ (תמונה ב-img, סרטון ב-vid), כותרת */
 const WORKS=[
-['ben1','הפודקאסט של בן בן ברוך','C6bqqvJss4P'],
+['ben1','הפודקאסט של בן בן ברוך'],
 ['d9','ראיון בחוף הים'],
 ['d4','האנשים הכי גדולים בעולם'],
 ['d8','אפשר להתחיל עם 1,000$'],
@@ -486,17 +482,11 @@ document.querySelectorAll('#fan .views').forEach((el,i)=>countUp(el.lastChild,HE
 
 $('#rail').innerHTML=VIRAL.map(([f,v,t])=>`<figure class="rc"><div class="im"><img src="img/${f}.jpg" alt="${esc(t)}" loading="lazy">${views(v)}</div></figure>`).join('');
 
-$('#grid').innerHTML=WORKS.map(([f,t,r],i)=>`<button type="button" class="wk" data-i="${i}"><span class="im"><img src="img/${f}.jpg" alt="" loading="lazy">${r?'':`<video class="pv" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-src="vid/p/${f}.mp4"></video>`}<span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="t">${esc(t)}</span><small>לצפייה בסרטון</small></button>`).join('');
+$('#grid').innerHTML=WORKS.map(([f,t],i)=>`<button type="button" class="wk" data-i="${i}"><span class="im"><img src="img/${f}.jpg" alt="" loading="lazy"><video class="pv" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-src="vid/p/${f}.mp4"></video><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span><span class="t">${esc(t)}</span><small>לצפייה בסרטון</small></button>`).join('');
 
-const pl=$('#pl'),plv=$('#plv'),pli=$('#pli'),pla=$('#pla');
-const reel=r=>`https://www.instagram.com/reel/${r}/`;
-const stop=()=>{plv.pause();plv.removeAttribute('src');plv.load();pli.replaceChildren()};
+const pl=$('#pl'),plv=$('#plv');
 let cur=0;
-const show=i=>{cur=(i+WORKS.length)%WORKS.length;const [f,t,r]=WORKS[cur];stop();$('#plc').textContent=t;plv.hidden=!!r;pli.hidden=!r;pla.hidden=true;
-  if(r){pla.href=reel(r);const n=document.createElement('iframe');n.title=t;n.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';n.allowFullscreen=true;n.src=reel(r)+'embed/';pli.append(n)}
-  else{plv.poster=`img/${f}.jpg`;plv.src=`vid/${f}.mp4`;plv.play().catch(()=>{})}};
-/* אם המקום שבו האתר מוצג חוסם נגנים מאתרים אחרים, מופיע במקום הנגן כפתור לאינסטגרם */
-document.addEventListener('securitypolicyviolation',e=>{if(/^(frame|child|default)-src/.test(e.effectiveDirective)&&pli.firstChild){pli.replaceChildren();pli.hidden=true;pla.hidden=false}});
+const show=i=>{cur=(i+WORKS.length)%WORKS.length;const [f,t]=WORKS[cur];plv.poster=`img/${f}.jpg`;plv.src=`vid/${f}.mp4`;$('#plc').textContent=t;plv.play().catch(()=>{})};
 $('#grid').addEventListener('click',e=>{const b=e.target.closest('.wk');if(!b)return;if(!pl.open)pl.showModal();show(+b.dataset.i)});
 /* תצוגה מקדימה שקטה: הסרטון מתנגן לבד רק כשהוא על המסך (לא אצל מי שביקש פחות תנועה או חיסכון בנתונים) */
 if(!still&&!(navigator.connection&&navigator.connection.saveData)&&'IntersectionObserver' in window){
@@ -517,7 +507,7 @@ $('#pln').addEventListener('click',()=>show(cur+1));
 $('#plp').addEventListener('click',()=>show(cur-1));
 pl.addEventListener('click',e=>{if(e.target===pl)pl.close()});
 pl.addEventListener('keydown',e=>{if(e.target===plv)return;if(e.key==='ArrowLeft')show(cur+1);if(e.key==='ArrowRight')show(cur-1)});
-pl.addEventListener('close',stop);
+pl.addEventListener('close',()=>{plv.pause();plv.removeAttribute('src');plv.load()});
 
 $('#stars').innerHTML=CLIENTS.slice(0,4).map(([f,n,h,c,u,l])=>`<a class="star" href="${u||ig(h)}" target="_blank" rel="noopener"><img src="img/c/${f}.jpg" alt="${esc(n)}" loading="lazy"><b>${esc(n)}</b><small><bdi dir="ltr">@${esc(h)}</bdi></small><span class="fol">${fol(c)}</span><small>${l||'עוקבים באינסטגרם'}</small></a>`).join('');
 
